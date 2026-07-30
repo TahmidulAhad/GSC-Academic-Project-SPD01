@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
 
 > 🏫 **SDP-01 Final Project** · Department of Computer Science & Engineering
-> BGC Trust University Bangladesh · Submitted: 2026
+> BGC Trust University Bangladesh · Submitted: December 03, 2025
 
 </div>
 
@@ -323,7 +323,11 @@ Manual testing checklist for critical functionality:
 | **Md. Saiful Islam Fahim** | Frontend Developer | 230241122 |
 | **Mehrub Hossen** | Backend Developer | — |
 
-**Supervisor:** Md. Asaduzzaman, Lecturer — Dept. of CSE, BGC Trust University Bangladesh
+**Supervised By:**  
+**Mrs. Ferdous Ara**  
+*Assistant Professor*  
+*Department of Computer Science & Engineering*  
+*BGC Trust University Bangladesh*
 
 ---
 
@@ -337,6 +341,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **Built with ❤️ for rural-urban connectivity in Bangladesh**
 
-*BGC Trust University Bangladesh · SDP-01 · 2026*
+*BGC Trust University Bangladesh · SDP-01 · December 2025*
 
 </div>
