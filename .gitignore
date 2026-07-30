@@ -1,0 +1,77 @@
+# ========================
+# Dependencies
+# ========================
+node_modules/
+.pnp
+.pnp.js
+
+# ========================
+# Build Output
+# ========================
+dist/
+dist-ssr/
+build/
+out/
+
+# ========================
+# Environment Variables (NEVER commit secrets)
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========================
+# Database Files
+# ========================
+*.sqlite
+*.sqlite3
+*.db
+
+# ========================
+# Upload Directories
+# ========================
+server/uploads/
+uploads/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+.DS_Store
+Thumbs.db
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# Tool / Misc
+# ========================
+metadata.json
+*.local
+*.tsbuildinfo
