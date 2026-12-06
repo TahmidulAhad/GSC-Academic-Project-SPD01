@@ -1,7 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const logo = "/logo01.png";
+
+const logo = `${import.meta.env.BASE_URL}logo01.png`;
 const Logo: React.FC = () => {
   return (
     <Link to="/" className="flex items-center">
@@ -9,5 +10,4 @@ const Logo: React.FC = () => {
     </Link>
   );
 };
-
 export default Logo;
